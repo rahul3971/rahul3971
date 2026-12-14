@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a Rahul Kumar, final year Student pursuing Bachelor of Computer<br>Applications (BCA) from Dehradun, Uttarakhand. <br>I have a strong Interest in Backend Development using Java.
+I am Rahul Kumar, final year Student pursuing Bachelor of Computer<br>Applications (BCA) from Dehradun, Uttarakhand. <br>I have a strong Interest in Backend Development using Java.
 
 
 ## 🌐 Socials:
